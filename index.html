@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Домашняя выпечка, просто и со вкусом — шарлотка, чизкейки, пирожки и хачапури на заказ в Петербурге</title>
-<meta name="description" content="Домашняя выпечка от Кристины в Санкт-Петербурге: шарлотка, чизкейки, творожная запеканка, морковный торт, пирожки, хачапури, пицца и лазанья. Меню с ценами, заказ за сутки, самовывоз у подъезда или встреча у метро.">
+<title>Домашние чизкейки, просто и со вкусом — чизкейки, брауни и ягодные тарты на заказ в Петербурге</title>
+<meta name="description" content="Домашние чизкейки от Кристины в Санкт-Петербурге: от классики до Сан-Себастьяна, брауни, ягодные тарты, запеканка, шарлотка и пирожки. Меню с ценами, заказ за сутки, самовывоз у подъезда или встреча у метро.">
 <meta name="theme-color" content="#FBF6EC">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Домашняя выпечка, просто и со вкусом">
-<meta property="og:description" content="Шарлотка, чизкейки, запеканка, пирожки и хачапури от Кристины. Меню с ценами, заказ за сутки.">
-<meta property="og:image" content="https://dom-vypechka.ru/img/og.jpg">
+<meta property="og:title" content="Домашние чизкейки, просто и со вкусом">
+<meta property="og:description" content="Чизкейки от классики до Сан-Себастьяна, брауни и ягодные тарты от Кристины. Меню с ценами, заказ за сутки.">
+<meta property="og:image" content="https://dom-vypechka.ru/img/og.jpg?v=2">
 <meta property="og:url" content="https://dom-vypechka.ru/">
 <link rel="canonical" href="https://dom-vypechka.ru/">
 <meta property="og:type" content="website">
@@ -226,7 +226,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
 
 /* kitchen gallery */
 .kitchen{overflow:hidden;background:var(--paper)}
-.scrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:28px 22px}
+.scrap{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px}
 .pol{position:relative;background:var(--card);padding:10px 10px 12px;box-shadow:var(--sh);border:0;text-align:left;cursor:zoom-in;transition:transform .25s}
 .pol:nth-child(4n+1){transform:rotate(-1.4deg)}.pol:nth-child(4n+2){transform:rotate(1deg)}.pol:nth-child(4n+3){transform:rotate(-.4deg)}.pol:nth-child(4n){transform:rotate(1.5deg)}
 .pol:hover{transform:rotate(0) scale(1.02);z-index:2}
@@ -234,22 +234,9 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
 .pol b{display:block;font-family:var(--hand);font-weight:400;font-size:21px;line-height:1.15;color:var(--pen);margin:9px 2px 0}
 .pol i{display:block;font-style:normal;font:500 12.5px/1.2 var(--sans);color:var(--muted);margin:3px 2px 0}
 .pol.hide{display:none}
-@media (max-width:600px){.scrap{grid-template-columns:1fr 1fr;gap:20px 12px}.pol{padding:7px 7px 9px}.pol b{font-size:17px;margin-top:7px}.pol i{font-size:11.5px}}
+@media (max-width:860px){.scrap{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.scrap{gap:20px 12px}.pol{padding:7px 7px 9px}.pol b{font-size:17px;margin-top:7px}.pol i{font-size:11.5px}}
 .more{display:flex;justify-content:center;margin-top:34px}
-
-/* honest */
-.honest{background:var(--paper2);overflow:hidden}
-.honest blockquote{margin:0 0 48px;max-width:900px;font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(30px,4.4vw,52px);line-height:1.1}
-.honest blockquote span{color:var(--red-d)}
-.honest blockquote cite{display:block;font-style:normal;font-family:var(--hand);font-size:26px;color:var(--pen);margin-top:16px;font-weight:400}
-.hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
-.hcard{position:relative;background:var(--card);padding:12px 12px 20px;box-shadow:var(--sh)}
-.hcard:nth-child(1){transform:rotate(-1.5deg)}.hcard:nth-child(2){transform:rotate(1deg);margin-top:26px}.hcard:nth-child(3){transform:rotate(-.6deg)}
-.hcard img{aspect-ratio:4/5;width:100%;object-fit:cover}
-.hcard h3{font-size:22px;font-weight:700;margin:14px 4px 6px}
-.hcard p{margin:0 4px;font-family:var(--hand);font-size:21px;line-height:1.25;color:var(--pen)}
-.hcard .redpen{display:inline-block;margin:12px 4px 0;font-family:var(--hand);font-size:22px;color:var(--red);border-bottom:2px solid var(--red);transform:rotate(-2deg)}
-@media (max-width:860px){.hgrid{grid-template-columns:1fr;max-width:420px;margin:0 auto}.hcard:nth-child(2){margin-top:0}}
 
 /* how */
 .how{overflow:hidden}
@@ -414,9 +401,9 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
 
 <header class="hdr">
   <div class="wrap hdr-in">
-    <a class="logo" href="#top" aria-label="Домашняя выпечка, просто и со вкусом">
+    <a class="logo" href="#top" aria-label="Домашние чизкейки, просто и со вкусом">
       <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#CC3727"/><path d="M10 27c0-6 6-11 14-11s14 5 14 11" fill="#F5D27A" stroke="#2A231D" stroke-width="2" stroke-linecap="round"/><path d="M9 27h30v3.5c0 2-1.6 3.5-3.5 3.5h-23C10.6 34 9 32.5 9 30.5z" fill="#C1813A" stroke="#2A231D" stroke-width="2" stroke-linejoin="round"/><path d="M17 21.5l2.5-2.5M23 20.5l2.5-2.5M29 21.5l2.5-2.5" stroke="#2A231D" stroke-width="2" stroke-linecap="round"/></svg>
-      <span><b>просто и со вкусом</b><small>домашняя выпечка · Санкт-Петербург</small></span>
+      <span><b>просто и со вкусом</b><small>домашние чизкейки · Санкт-Петербург</small></span>
     </a>
     <nav class="nav" aria-label="Разделы">
       <a href="#menu">Меню</a><a href="#quiz">Какой вы пирог</a><a href="#how">Как заказать</a><a href="#about">Обо мне</a><a href="#faq">Вопросы</a>
@@ -431,8 +418,8 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   <div class="wrap hero-in">
     <div class="hero-l">
       <span class="kicker">домашняя кухня Кристины</span>
-      <h1>Домашняя выпечка, <span class="u">просто и со вкусом</span></h1>
-      <p class="lead">Готовлю для своей семьи, но часто хочется испечь больше, чем мы съедаем. Шарлотка, чизкейки, творожная запеканка, пирожки, хачапури и лазанья: пеку то, что любят мои родные.</p>
+      <h1>Домашние чизкейки, <span class="u">просто и со вкусом</span></h1>
+      <p class="lead">Готовлю для своей семьи, но часто хочется испечь больше, чем мы съедаем. Основные позиции: чизкейки (от классики до Сан-Себастьяна), брауни, ягодные тарты с заварным или сметанным кремом. Но есть и многое другое на ваш выбор.</p>
       <div class="cta">
         <a class="btn red" href="#menu">Выбрать в меню</a>
         <a class="btn line" href="https://vk.me/club240576994" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0077FF" d="M12.8 18c-6 0-9.4-4.1-9.6-11h3c.1 5 2.3 7.2 4.1 7.6V7h2.8v4.3c1.7-.2 3.6-2.2 4.2-4.3H20c-.5 2.7-2.4 4.7-3.8 5.5 1.4.7 3.6 2.4 4.5 5.5h-3.1c-.7-2.1-2.4-3.8-4.6-4V18z"/></svg>Написать в VK</a>
@@ -445,11 +432,11 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
     </div>
     <div class="hero-r">
       <div class="plate" id="plate">
-        <div class="ph"><img id="plImg" src="img/c/sharlotka.jpg" alt="Шарлотка с яблоками" width="820" height="820" fetchpriority="high"></div>
+        <div class="ph"><img id="plImg" src="img/c/h-coconut.jpg" alt="Кокосовый чизкейк" width="820" height="820" fetchpriority="high"></div>
         <svg class="ring" viewBox="0 0 400 400" aria-hidden="true"><path id="ringPath" d="M214 14 C 318 18, 392 98, 386 206 C 380 316, 292 390, 190 386 C 86 382, 10 300, 14 194 C 18 96, 100 18, 206 20 C 286 22, 344 60, 368 112"/></svg>
-        <div class="ptag"><svg viewBox="0 0 132 84" aria-hidden="true"><path d="M70 6 C 112 4, 130 26, 126 46 C 122 70, 88 80, 58 78 C 24 76, 4 60, 8 38 C 12 16, 40 6, 78 8 C 96 9, 110 14, 118 22"/></svg><span id="plPrice">400 ₽</span></div>
+        <div class="ptag"><svg viewBox="0 0 132 84" aria-hidden="true"><path d="M70 6 C 112 4, 130 26, 126 46 C 122 70, 88 80, 58 78 C 24 76, 4 60, 8 38 C 12 16, 40 6, 78 8 C 96 9, 110 14, 118 22"/></svg><span id="plPrice">700 ₽</span></div>
       </div>
-      <div class="pcap" aria-live="polite"><b id="plName">Шарлотка с яблоками</b><span id="plNote">много яблок, мало теста</span></div>
+      <div class="pcap" aria-live="polite"><b id="plName">Кокосовый чизкейк</b><span id="plNote">этого красавчика больше нигде не найдёте</span></div>
       <div class="pctl">
         <button class="rbtn" id="plPrev" aria-label="Предыдущее блюдо"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div class="pdots" id="plDots"></div>
@@ -520,18 +507,6 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   </div>
 </section>
 
-<!-- HONEST -->
-<section class="honest sec">
-  <div class="wrap">
-    <blockquote class="rv">«Изысков не ждите, <span>а вот душевности и вкуса обещаю</span>»<cite>честно о том, как выглядит моя выпечка</cite></blockquote>
-    <div class="hgrid">
-      <article class="hcard rv"><img src="img/x/ezhiki.jpg" alt="Муравейники в форме ёжиков в руке" loading="lazy" width="900" height="1200"><h3>Муравейники</h3><p>Формочек у меня пока нет, слепились такие ёжики. По вкусу как классический муравейник, всем понравились</p><span class="redpen">а я ещё орешки добавила</span></article>
-      <article class="hcard rv"><img src="img/x/sloyki.jpg" alt="Слойки с корицей" loading="lazy" width="900" height="1200"><h3>Слойки с корицей</h3><p>Сахарно-коричная начинка вытекла, и я её неэстетично намазюкала сверху</p><span class="redpen">над внешностью ещё работаю</span></article>
-      <article class="hcard rv"><img src="img/x/karavai.jpg" alt="Пышная шарлотка на кефире" loading="lazy" width="900" height="1200"><h3>Шарлотка на кефире</h3><p>Тесто вышло из берегов, поднялось, будто каравай испекла, но потом опало. И такое бывает</p><span class="redpen">тесто, оно живое</span></article>
-    </div>
-  </div>
-</section>
-
 <!-- HOW -->
 <section class="how sec grid-paper" id="how">
   <div class="wrap">
@@ -597,7 +572,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
       <details><summary>Будет красиво, как в кондитерской?</summary><p>Честно: нет. Никаких мастик, дизайнов и ярусов. Выглядит по-домашнему, а вот душевности и вкуса обещаю.</p></details>
       <details><summary>Можно поменьше сладкого? А детям?</summary><p>Творожную запеканку могу сделать без сахара, чтобы потом полить сгущёнкой. Маффины неприторные, их можно даже маленьким детям. Морковный торт тоже неприторный.</p></details>
       <details><summary>А если хочется того, чего нет в меню?</summary><p>Напишите. В разделе «Ещё с моей кухни» то, что я уже пекла для своих: многое могу повторить.</p></details>
-      <details><summary>Как хранить?</summary><p>Ватрушки мягкие не только в первый день, а если разогреть их в микроволновке, будут как свежие. Шоколадную колбаску держите строго в холодильнике, иначе подтаивает по краям.</p></details>
+      <details><summary>Как хранить?</summary><p>Ватрушки мягкие не только в первый день, а если разогреть их в микроволновке, будут как свежие.</p></details>
       <details><summary>Как оплатить?</summary><p>Переводом или наличными при встрече, как вам удобнее.</p></details>
       <details><summary>Что за подарок к первому заказу?</summary><p>Дегустационный кусочек к основному блюду, чтобы вы попробовали что-нибудь ещё.</p></details>
     </div>
@@ -657,10 +632,10 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
 <footer class="foot">
   <div class="wrap">
     <div class="foot-in">
-      <div><b class="hand">просто и со вкусом</b><span>домашняя выпечка Кристины, Санкт-Петербург</span></div>
+      <div><b class="hand">просто и со вкусом</b><span>домашние чизкейки Кристины, Санкт-Петербург</span></div>
       <div><a href="https://vk.ru/club240576994" target="_blank" rel="noopener">Группа ВКонтакте</a><br><a href="tel:+79218961218">+7 921 896-12-18</a></div>
     </div>
-    <div class="cp"><span>© 2026 Домашняя выпечка, просто и со вкусом</span><a href="privacy.html">Политика обработки персональных данных</a></div>
+    <div class="cp"><span>© 2026 Домашние чизкейки, просто и со вкусом</span><a href="privacy.html">Политика обработки персональных данных</a></div>
   </div>
 </footer>
 
@@ -699,26 +674,25 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
     {id:"smetannik",c:"tea",t:"Сметанник насыпной",p:500,n:"Очень простые ингредиенты, но так нежно и вкусно. В магазине такого не продают",img:"smetannik"},
     {id:"pirozhki",c:"meal tea",t:"Пирожки дрожжевые",p:50,u:"шт.",q:6,n:"Простые домашние, ароматные и пушистые: с картошкой и луком, с яблоками и с другими начинками",img:"pirozhki"},
     {id:"khachapuri",c:"meal",t:"Хачапури по-мегрельски",p:100,u:"шт.",q:4,n:"Улетают за 5 минут, нежнятина",img:"khachapuri",v:[{l:"1 шт.",p:100,u:"шт.",q:4},{l:"большой",p:650,q:1}]},
-    {id:"kapustny",c:"meal",t:"Пирог с капустой",p:600,n:"Основательный, сытный, с характером",img:"kapustny"},
-    {id:"pizza",c:"meal",t:"Пицца на пышном тесте",p:700,n:"Весёлая, компанейская, с разным набором ингредиентов",img:"pizza"},
-    {id:"lasagna",c:"meal",t:"Лазанья болоньезе",p:700,n:"Классическая: с фаршем и соусом бешамель",img:"lasagna"},
-    {id:"galeta",c:"meal",t:"Галета со шпинатом и сыром",p:600,n:"Добавляю сулугуни. Тесто тонкое, рассыпчатое",img:"galeta"}
+    {id:"kapustny",c:"meal",t:"Пирог с капустой",p:600,n:"Основательный, сытный, с характером",img:"kapustny"}
   ];
   const byId = Object.fromEntries(MENU.map(m => [m.id, m]));
   const CATS = [["all","Всё"],["tea","К чаю"],["cake","Чизкейки и торты"],["meal","Сытное"]];
 
+  // id = позиция меню; без id цены пока нет, в записку уходит с пометкой «цену подскажу»
   const HERO = [
-    {id:"sharlotka",img:"sharlotka",t:"Шарлотка с яблоками",n:"много яблок, мало теста",pr:"400 ₽"},
-    {id:"carrot",img:"carrot",t:"Морковный тортик",n:"мой фаворит, неприторный",pr:"700 ₽"},
-    {id:"tart",img:"tart",t:"Ягодный тарт",n:"со смородиной и малиной",pr:"600 ₽"},
-    {id:"coconut",img:"coconut",t:"Кокосовый чизкейк",n:"этого красавчика больше нигде не найдёте",pr:"700 ₽"},
-    {id:"khachapuri",img:"khachapuri",t:"Хачапури",n:"улетают за 5 минут",pr:"100 ₽",small:"/шт"},
-    {id:"brownie",img:"brownie",t:"Брауни",n:"корочка твёрдая, внутри тягучая",pr:"800 ₽"},
-    {id:"pirozhki",img:"pirozhki",t:"Пирожки",n:"ароматные и пушистые",pr:"50 ₽",small:"/шт"},
-    {id:"sansebastian",img:"sansebastian",t:"Чизкейк Сан-Себастьян",n:"нежнее, чем в пекарне",pr:"700 ₽"}
+    {id:"coconut",img:"h-coconut",t:"Кокосовый чизкейк",n:"этого красавчика больше нигде не найдёте",pr:"700 ₽"},
+    {img:"h-newyork",t:"Классический чизкейк Нью-Йорк",n:"та самая классика, цену подскажу"},
+    {id:"sansebastian",img:"h-sansebastian",t:"Чизкейк Сан-Себастьян",n:"нежнее, чем в пекарне",pr:"700 ₽"},
+    {id:"korolevskaya",img:"h-korolevskaya",t:"Королевская ватрушка",n:"как чизкейк, но менее жирная на вкус",pr:"700 ₽"},
+    {id:"zapekanka",img:"h-zapekanka",t:"Ягодная запеканка",n:"нежная-пренежная, с ягодами",pr:"600 ₽"},
+    {img:"h-nobake",t:"Ягодный чизкейк без выпечки",n:"с ягодами сверху, цену подскажу"},
+    {id:"brownie",img:"h-brownie",t:"Брауни",n:"корочка твёрдая, внутри тягучая",pr:"800 ₽"},
+    {id:"tart",img:"h-tart",t:"Ягодный тарт",n:"со смородиной и малиной",pr:"600 ₽"},
+    {img:"h-minitart",t:"Мини-тарты ягодные",n:"те же тарты, только маленькие, цену подскажу"}
   ];
 
-  const GAL = [{"k": "101_0", "name": "Сдобные булочки с яблоками", "date": "30.09"}, {"k": "97_0", "name": "Песочный яблочный пирог", "date": "28.09"}, {"k": "89_1", "name": "Наполеон", "date": "24.09"}, {"k": "83_1", "name": "Чизкейк с нектарином", "date": "19.09"}, {"k": "72_2", "name": "Песочный пирог с персиками", "date": "12.09"}, {"k": "67_0", "name": "Кексики-мишки из манки", "date": "10.09"}, {"k": "64_0", "name": "Яблочный рулет", "date": "09.09"}, {"k": "47_0", "name": "Булочки с корицей", "date": "30.08"}, {"k": "46_3", "name": "Яблочный пирог на сковороде", "date": "26.08"}, {"k": "38_0", "name": "Тарталетки с варёной сгущёнкой", "date": "20.08"}, {"k": "169_0", "name": "Сырники", "date": "10.11"}, {"k": "170_1", "name": "Слойка-косичка со сгущёнкой", "date": "11.11"}, {"k": "165_0", "name": "Сырные оладушки с зеленью", "date": "08.11"}, {"k": "1_0", "name": "Творожный пирог со смородиной", "date": "30.07"}, {"k": "133_0", "name": "Тыквенный пирог", "date": "27.10"}, {"k": "121_1", "name": "Шоколадная колбаска", "date": "19.10"}, {"k": "106_1", "name": "Кыстыбый с картошкой", "date": "03.10"}, {"k": "6_2", "name": "Оладьи из кабачков", "date": "01.08"}, {"k": "171_0", "name": "Котлеты с сыром и зеленью", "date": "12.11"}, {"k": "39_0", "name": "Домашние бургеры", "date": "21.08"}, {"k": "48_0", "name": "Чизкейк с яблоками", "date": "31.08"}, {"k": "35_1", "name": "Имбирное печенье", "date": "19.08"}];
+  const GAL = [{"k": "101_0", "name": "Сдобные булочки с яблоками", "date": "30.09"}, {"k": "97_0", "name": "Песочный яблочный пирог", "date": "28.09"}, {"k": "83_1", "name": "Чизкейк с нектарином", "date": "19.09"}, {"k": "72_2", "name": "Песочный пирог с персиками", "date": "12.09"}];
 
   // ===== order state =====
   const order = new Map(); // key -> {id, vi, qty, title, price, unit, custom}
@@ -761,7 +735,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
     setTimeout(() => {
       plImg.src = "img/c/" + h.img + ".jpg"; plImg.alt = h.t;
       $("plName").textContent = h.t; $("plNote").textContent = h.n;
-      $("plPrice").innerHTML = h.pr + (h.small ? `<small>${h.small}</small>` : "");
+      $("plPrice").parentElement.style.visibility = h.pr ? "" : "hidden"; $("plPrice").innerHTML = (h.pr || "") + (h.small ? `<small>${h.small}</small>` : "");
       plImg.classList.remove("out");
       ring.getBoundingClientRect(); ring.style.transition = ""; ring.style.strokeDashoffset = 0;
     }, 280);
@@ -771,7 +745,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   function auto() { clearInterval(htimer); if (!reduce) htimer = setInterval(() => { if (!document.hidden) showHero(hi + 1); }, 5200); }
   $("plPrev").onclick = () => { showHero(hi - 1); auto(); };
   $("plNext").onclick = () => { showHero(hi + 1); auto(); };
-  $("plAdd").onclick = () => { const id = HERO[hi].id, m = byId[id]; addItem(id, m.v ? 0 : null); toast(); };
+  $("plAdd").onclick = () => { const h = HERO[hi], m = byId[h.id]; if (m) addItem(h.id, m.v ? 0 : null); else addCustom(h.t); toast(); };
   let tx = null;
   $("plate").addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, {passive: true});
   $("plate").addEventListener("touchend", e => { if (tx == null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) { showHero(hi + (dx < 0 ? 1 : -1)); auto(); } tx = null; });
@@ -862,7 +836,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
     k: {id: "kapustny", t: "Пирог с капустой", d: "Основательный, сытный, с характером", img: "img/m/kapustny.jpg"},
     a: {id: "sharlotka", t: "Шарлотка", d: "Лёгкий, воздушный, чуть с кислинкой", img: "img/c/sharlotka.jpg"},
     z: {id: "zapekanka", t: "Творожная запеканка", d: "Нежный, уютный, домашний", img: "img/m/zapekanka.jpg"},
-    p: {id: "pizza", t: "Пицца", d: "Весёлый, компанейский, с разным набором качеств", img: "img/m/pizza.jpg"}
+    p: {id: "khachapuri", t: "Хачапури", d: "Душа компании: улетают за 5 минут", img: "img/m/khachapuri.jpg", own: true}
   };
   const Q = [
     {q: "Идеальный вечер — это…", o: [["Плотный ужин и разговоры до ночи", "k"], ["Прогулка и чай с чем-нибудь лёгким", "a"], ["Плед, сериал и тишина", "z"], ["Друзья, музыка и много шума", "p"]]},
@@ -880,9 +854,9 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
       const best = Object.entries(score).sort((a, b) => b[1] - a[1])[0][0], r = RES[best], m = byId[r.id];
       qcard.innerHTML = `<div class="qprog">${Q.map(() => `<i class="on"></i>`).join("")}</div>
         <div class="qres"><div class="ci">${r.doodle ? DOODLE[r.doodle] : `<img src="${r.img}" alt="${r.t}">`}</div>
-        <div><small>вы —</small><h3>${r.t}</h3><p>${r.d}</p><span class="src">Так я описала этот пирог в группе. ${m.t}: ${rub(m.p)}</span></div></div>
+        <div><small>вы —</small><h3>${r.t}</h3><p>${r.d}</p><span class="src">${r.own ? "" : "Так я описала этот пирог в группе. "}${m.t}: ${rub(m.p)}</span></div></div>
         <div class="qact"><button class="btn red" type="button" id="qOrder">Заказать свой пирог</button><button class="again" type="button" id="qAgain">Пройти ещё раз</button></div>`;
-      $("qOrder").onclick = () => { addItem(r.id, null); $("qOrder").textContent = "В записке ✓"; };
+      $("qOrder").onclick = () => { addItem(r.id, m.v ? 0 : null); $("qOrder").textContent = "В записке ✓"; };
       $("qAgain").onclick = () => { qi = 0; score = {}; qRender(); };
     }
   }
@@ -956,7 +930,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
     let ok = false;
     try {
       const res = await fetch(LEAD_URL, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, signal: AbortSignal.timeout(20000),
-        body: JSON.stringify({site: location.hostname, name: form.name.value.trim(), phone: ph.value, details: ["Сайт Домашняя выпечка", ...details()].join("; "), comment: form.comment.value.trim(), website: form.website.value})});
+        body: JSON.stringify({site: location.hostname, name: form.name.value.trim(), phone: ph.value, details: ["Сайт Домашние чизкейки", ...details()].join("; "), comment: form.comment.value.trim(), website: form.website.value})});
       ok = (await res.json()).ok === true;
     } catch (x) {}
     submitBtn.disabled = false; submitBtn.textContent = "Отправить записку";
