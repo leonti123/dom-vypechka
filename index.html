@@ -114,9 +114,9 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
 .anim .plate .ring path{transition:stroke-dashoffset 1.1s ease}
 .ptag{position:absolute;right:-2%;top:3%;width:132px;height:84px;display:grid;place-items:center;transform:rotate(8deg)}
 .ptag svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.ptag svg path{fill:none;stroke:var(--red);stroke-width:3;stroke-linecap:round}
+.ptag svg path{fill:var(--paper);stroke:var(--red);stroke-width:3;stroke-linecap:round}
 .ptag span{position:relative;font-family:var(--hand);font-size:36px;color:var(--red);line-height:1;white-space:nowrap}
-.ptag small{font-size:22px}
+.ptag small{display:block;text-align:center;font-size:19px;line-height:1;margin-top:-3px}
 .pcap{position:relative;margin-top:6px;text-align:center;min-height:86px;max-width:440px}
 .pcap b{display:block;font-family:var(--hand);font-weight:400;font-size:34px;line-height:1.1;color:var(--pen)}
 .pcap span{display:block;font-family:var(--hand);font-size:23px;color:#4D63A6;line-height:1.2;margin-top:4px}
@@ -435,7 +435,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
       <div class="plate" id="plate">
         <div class="ph"><img id="plImg" src="img/c/h-coconut.jpg" alt="Кокосовый чизкейк" width="820" height="820" fetchpriority="high"></div>
         <svg class="ring" viewBox="0 0 400 400" aria-hidden="true"><path id="ringPath" d="M214 14 C 318 18, 392 98, 386 206 C 380 316, 292 390, 190 386 C 86 382, 10 300, 14 194 C 18 96, 100 18, 206 20 C 286 22, 344 60, 368 112"/></svg>
-        <div class="ptag"><svg viewBox="0 0 132 84" aria-hidden="true"><path d="M70 6 C 112 4, 130 26, 126 46 C 122 70, 88 80, 58 78 C 24 76, 4 60, 8 38 C 12 16, 40 6, 78 8 C 96 9, 110 14, 118 22"/></svg><span id="plPrice">700 ₽</span></div>
+        <div class="ptag"><svg viewBox="0 0 132 84" aria-hidden="true"><path d="M70 6 C 112 4, 130 26, 126 46 C 122 70, 88 80, 58 78 C 24 76, 4 60, 8 38 C 12 16, 40 6, 78 8 C 96 9, 110 14, 118 22"/></svg><span id="plPrice">800 ₽</span></div>
       </div>
       <div class="pcap" aria-live="polite"><b id="plName">Кокосовый чизкейк</b><span id="plNote">этого красавчика больше нигде не найдёте</span></div>
       <div class="pctl">
@@ -475,7 +475,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
     <div class="sec-head rv">
       <span class="kicker">меню</span>
       <h2>Что я пеку</h2>
-      <p>Цены за целый пирог или торт, пирожки и хачапури поштучно. Отметьте, что хочется, и отправьте мне записку: заказы принимаю за сутки.</p>
+      <p>Пироги и торты продаю целиком, мини-тарты, пирожки и хачапури поштучно. Отметьте, что хочется, и отправьте мне записку: заказы принимаю за сутки.</p>
     </div>
     <div class="tabs" id="tabs" role="tablist" aria-label="Разделы меню"></div>
     <div class="mgrid" id="mgrid"></div>
@@ -661,16 +661,19 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   };
 
   const MENU = [
-    {id:"coconut",c:"cake",t:"Кокосовый чизкейк",p:700,n:"Нежный, сливочный, с нотками ванили и кокоса. Этого красавчика вы больше нигде не найдёте",img:"coconut",fav:"это лучший"},
-    {id:"sansebastian",c:"cake",t:"Чизкейк Сан-Себастьян",p:700,n:"Добавляю кокосовую стружку и ванилин. Нежнее, чем в пекарне",img:"sansebastian"},
-    {id:"korolevskaya",c:"cake",t:"Королевская ватрушка",p:700,n:"Как чизкейк, но менее жирная на вкус",img:"korolevskaya"},
-    {id:"zapekanka",c:"cake",t:"Творожная запеканка",p:600,n:"Нежная-пренежная, с ягодами или фруктами. Можно без сахара, чтобы потом полить сгущёнкой",img:"zapekanka"},
-    {id:"brownie",c:"tea",t:"Брауни",p:800,n:"Из горького шоколада: корочка твёрдая, а внутри мягкая тягучая начинка",img:"brownie"},
-    {id:"tart",c:"tea",t:"Тарт",p:600,n:"Как в пекарне. Ягодный со смородиной и малиной или яблочный",img:"tart",fav:"тоже любимый",v:[{l:"ягодный",p:600,img:"tart"},{l:"яблочный",p:600,img:"tart_apple"}]},
+    {id:"coconut",c:"cake",t:"Кокосовый чизкейк",p:800,n:"Нежный, сливочный, с нотками ванили и кокоса. Этого красавчика вы больше нигде не найдёте",img:"coconut",fav:"это лучший"},
+    {id:"newyork",c:"cake",t:"Классический чизкейк Нью-Йорк",p:800,n:"Та самая классика",heroPhoto:true},
+    {id:"sansebastian",c:"cake",t:"Чизкейк Сан-Себастьян",p:750,n:"Добавляю кокосовую стружку и ванилин. Нежнее, чем в пекарне",img:"sansebastian"},
+    {id:"nobake",c:"cake",t:"Ягодный чизкейк без выпечки",p:750,n:"С ягодами сверху",heroPhoto:true},
+    {id:"korolevskaya",c:"cake",t:"Королевская ватрушка",p:800,n:"Как чизкейк, но менее жирная на вкус",img:"korolevskaya"},
+    {id:"zapekanka",c:"cake",t:"Творожная запеканка",p:700,n:"Нежная-пренежная, с ягодами или фруктами. Можно без сахара, чтобы потом полить сгущёнкой",img:"zapekanka"},
+    {id:"brownie",c:"tea",t:"Брауни",p:850,n:"Из горького шоколада: корочка твёрдая, а внутри мягкая тягучая начинка",img:"brownie"},
+    {id:"tart",c:"tea",t:"Тарт",p:650,n:"Как в пекарне. Ягодный со смородиной и малиной или яблочный",img:"tart",fav:"тоже любимый",v:[{l:"ягодный",p:650,img:"tart"},{l:"яблочный",p:600,img:"tart_apple"}]},
+    {id:"minitart",c:"tea",t:"Мини-тарты ягодные",p:100,u:"шт.",n:"Те же тарты, только маленькие",heroPhoto:true},
     {id:"carrot",c:"cake",t:"Морковный торт",p:700,n:"Неприторный, моркови не чувствуется: нежный бисквит и крем",img:"carrot",fav:"мой фаворит"},
     {id:"napoleon",c:"cake",t:"Наполеон",p:700,n:"Тонкие слоёные коржи, нежный крем и хрустящая крошка сверху",img:"napoleon"},
-    {id:"sharlotka",c:"tea",t:"Шарлотка с яблоками",p:400,n:"Много яблок, мало теста",img:"sharlotka",fav:"делит 1-е место"},
-    {id:"smetannik",c:"tea",t:"Сметанник насыпной",p:500,n:"Очень простые ингредиенты, но так нежно и вкусно. В магазине такого не продают",img:"smetannik"},
+    {id:"sharlotka",c:"tea",t:"Шарлотка с яблоками",p:450,n:"Много яблок, мало теста",img:"sharlotka",fav:"делит 1-е место"},
+    {id:"smetannik",c:"tea",t:"Сметанник насыпной",p:600,n:"Очень простые ингредиенты, но так нежно и вкусно. В магазине такого не продают",img:"smetannik"},
     {id:"vatrushki",c:"tea",t:"Ватрушки как в детстве",p:350,n:"Мягкие не только в первый день. Разогреете в микроволновке, будут как свежие",img:"vatrushki"},
     {id:"muffins",c:"tea",t:"Кексы и маффины",p:300,n:"Неприторные, можно даже маленьким детям",img:"muffins",v:[{l:"4 маффина",p:300},{l:"большой кекс",p:350}]},
     {id:"pirozhki",c:"meal tea",t:"Пирожки дрожжевые",p:50,u:"шт.",q:6,n:"Простые домашние, ароматные и пушистые: с картошкой и луком, с яблоками и с другими начинками",img:"pirozhki"},
@@ -680,17 +683,16 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   const byId = Object.fromEntries(MENU.map(m => [m.id, m]));
   const CATS = [["all","Всё"],["cake","Чизкейки и торты"],["tea","К чаю"],["meal","Сытное"]];
 
-  // id = позиция меню; без id цены пока нет, в записку уходит с пометкой «цену подскажу»
   const HERO = [
-    {id:"coconut",img:"h-coconut",t:"Кокосовый чизкейк",n:"этого красавчика больше нигде не найдёте",pr:"700 ₽"},
-    {img:"h-newyork",t:"Классический чизкейк Нью-Йорк",n:"та самая классика, цену подскажу"},
-    {id:"sansebastian",img:"h-sansebastian",t:"Чизкейк Сан-Себастьян",n:"нежнее, чем в пекарне",pr:"700 ₽"},
-    {id:"korolevskaya",img:"h-korolevskaya",t:"Королевская ватрушка",n:"как чизкейк, но менее жирная на вкус",pr:"700 ₽"},
-    {id:"zapekanka",img:"h-zapekanka",t:"Ягодная запеканка",n:"нежная-пренежная, с ягодами",pr:"600 ₽"},
-    {img:"h-nobake",t:"Ягодный чизкейк без выпечки",n:"с ягодами сверху, цену подскажу"},
-    {id:"brownie",img:"h-brownie",t:"Брауни",n:"корочка твёрдая, внутри тягучая",pr:"800 ₽"},
-    {id:"tart",img:"h-tart",t:"Ягодный тарт",n:"со смородиной и малиной",pr:"600 ₽"},
-    {img:"h-minitart",t:"Мини-тарты ягодные",n:"те же тарты, только маленькие, цену подскажу"}
+    {id:"coconut",img:"h-coconut",t:"Кокосовый чизкейк",n:"этого красавчика больше нигде не найдёте"},
+    {id:"newyork",img:"h-newyork",t:"Классический чизкейк Нью-Йорк",n:"та самая классика"},
+    {id:"sansebastian",img:"h-sansebastian",t:"Чизкейк Сан-Себастьян",n:"нежнее, чем в пекарне"},
+    {id:"korolevskaya",img:"h-korolevskaya",t:"Королевская ватрушка",n:"как чизкейк, но менее жирная на вкус"},
+    {id:"zapekanka",img:"h-zapekanka",t:"Ягодная запеканка",n:"нежная-пренежная, с ягодами"},
+    {id:"nobake",img:"h-nobake",t:"Ягодный чизкейк без выпечки",n:"с ягодами сверху"},
+    {id:"brownie",img:"h-brownie",t:"Брауни",n:"корочка твёрдая, внутри тягучая"},
+    {id:"tart",img:"h-tart",t:"Ягодный тарт",n:"со смородиной и малиной"},
+    {id:"minitart",img:"h-minitart",t:"Мини-тарты ягодные",n:"те же тарты, только маленькие"}
   ];
 
   const GAL = [{"k": "101_0", "name": "Сдобные булочки с яблоками", "date": "30.09"}, {"k": "97_0", "name": "Песочный яблочный пирог", "date": "28.09"}, {"k": "83_1", "name": "Чизкейк с нектарином", "date": "19.09"}, {"k": "72_2", "name": "Песочный пирог с персиками", "date": "12.09"}];
@@ -723,7 +725,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   const plural = (n, a, b, c) => { const m10 = n % 10, m100 = n % 100; return m10 === 1 && m100 !== 11 ? a : m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20) ? b : c; };
 
   // ===== hero plate =====
-  let hi = 0, htimer = null;
+  let hi = 0, shown = HERO[0], htimer = null;
   const plImg = $("plImg"), ring = $("ringPath");
   const ringLen = ring.getTotalLength ? ring.getTotalLength() : 1300;
   ring.style.strokeDasharray = ringLen; ring.style.strokeDashoffset = 0;
@@ -734,9 +736,11 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
     plImg.classList.add("out");
     ring.style.transition = "none"; ring.style.strokeDashoffset = ringLen;
     setTimeout(() => {
+      shown = h;
       plImg.src = "img/c/" + h.img + ".jpg"; plImg.alt = h.t;
       $("plName").textContent = h.t; $("plNote").textContent = h.n;
-      $("plPrice").parentElement.style.visibility = h.pr ? "" : "hidden"; $("plPrice").innerHTML = (h.pr || "") + (h.small ? `<small>${h.small}</small>` : "");
+      const m = byId[h.id], info = itemInfo(h.id, m.v ? 0 : null);
+      $("plPrice").innerHTML = rub(info.price) + (info.unit ? `<small>за ${info.unit}</small>` : "");
       plImg.classList.remove("out");
       ring.getBoundingClientRect(); ring.style.transition = ""; ring.style.strokeDashoffset = 0;
     }, 280);
@@ -746,7 +750,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   function auto() { clearInterval(htimer); if (!reduce) htimer = setInterval(() => { if (!document.hidden) showHero(hi + 1); }, 5200); }
   $("plPrev").onclick = () => { showHero(hi - 1); auto(); };
   $("plNext").onclick = () => { showHero(hi + 1); auto(); };
-  $("plAdd").onclick = () => { const h = HERO[hi], m = byId[h.id]; if (m) addItem(h.id, m.v ? 0 : null); else addCustom(h.t); toast(); };
+  $("plAdd").onclick = () => { const m = byId[shown.id]; addItem(m.id, m.v ? 0 : null); toast(); };
   let tx = null;
   $("plate").addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, {passive: true});
   $("plate").addEventListener("touchend", e => { if (tx == null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) { showHero(hi + (dx < 0 ? 1 : -1)); auto(); } tx = null; });
@@ -770,7 +774,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   }
   grid.innerHTML = MENU.map(m => `
     <article class="dish" data-id="${m.id}" data-c="${m.c}">
-      <div class="pic${m.doodle ? " doodle" : ""}">${m.doodle ? DOODLE[m.doodle] : `<img src="img/m/${m.img}.jpg" alt="${m.t}" loading="lazy" width="600" height="800">`}${m.fav ? `<span class="fav">${m.fav}</span>` : ""}</div>
+      <div class="pic${m.doodle ? " doodle" : ""}">${m.doodle ? DOODLE[m.doodle] : `<img src="img/${m.heroPhoto ? "c/h-" + m.id : "m/" + m.img}.jpg" alt="${m.t}" loading="lazy" width="600" height="800">`}${m.fav ? `<span class="fav">${m.fav}</span>` : ""}</div>
       <h3>${m.t}</h3>
       <p class="note">${m.n}</p>
       ${m.v ? `<div class="vars">${m.v.map((v, i) => `<button type="button" data-vi="${i}" class="${i ? "" : "on"}">${v.l}</button>`).join("")}</div>` : ""}
@@ -800,7 +804,7 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   });
 
   // ===== order list in form =====
-  const QUICK = ["coconut", "sansebastian", "korolevskaya", "brownie", "tart", "sharlotka"];
+  const QUICK = ["coconut", "newyork", "sansebastian", "nobake", "korolevskaya", "brownie", "tart", "minitart", "sharlotka"];
   $("qadd").innerHTML = QUICK.map(id => `<button type="button" data-q="${id}">+ ${byId[id].t}</button>`).join("");
   $("qadd").addEventListener("click", e => { const b = e.target.closest("[data-q]"); if (b) { const m = byId[b.dataset.q]; addItem(m.id, m.v ? 0 : null); } });
   $("olist").addEventListener("click", e => {
@@ -829,7 +833,20 @@ h1,h2,h3{font-family:var(--serif);line-height:1.08;margin:0;font-weight:800;lett
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(es => { nearForm = es[0].isIntersecting; $("obar").hidden = !count() || nearForm; }, {rootMargin: "0px 0px -20% 0px"}).observe($("order"));
   }
-  try { const saved = JSON.parse(sessionStorage.getItem("psv_order") || "[]"); saved.forEach(([k, it]) => { if (it && it.title) order.set(k, it); }); } catch (x) {}
+  // В уже открытых вкладках пересчитываем записку по текущему меню.
+  try {
+    const saved = JSON.parse(sessionStorage.getItem("psv_order") || "[]");
+    for (const [k, it] of saved) {
+      const m = it.custom ? MENU.find(m => m.t === it.title) : byId[it.id];
+      if (!m) {
+        if (it.custom && GAL.some(g => g.name + " (из «Ещё с моей кухни»)" === it.title)) order.set(k, it);
+        continue;
+      }
+      const vi = m.v ? (it.vi ?? 0) : null;
+      if (m.v && !m.v[vi]) continue;
+      order.set(keyOf(m.id, vi), {id: m.id, vi, qty: it.qty, ...itemInfo(m.id, vi)});
+    }
+  } catch (x) {}
   sync();
 
   // ===== quiz =====
